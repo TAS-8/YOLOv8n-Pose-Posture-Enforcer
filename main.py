@@ -9,7 +9,7 @@ root.geometry(f"{root.winfo_screenwidth()}x{root.winfo_screenheight()}+0+0")
 root.attributes('-alpha', 0.0) 
 root.attributes('-topmost', True) 
 root.configure(bg='black')
-root.update() 
+root.update()
 
 cap = cv2.VideoCapture(0)
 model = YOLO("yolov8n-pose.pt")
